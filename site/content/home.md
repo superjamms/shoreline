@@ -12,12 +12,6 @@ description: Weekly open mic and open jam at Shoreline Brewery in Michigan City,
 
 === block
 
-::: callout
-**New hours starting Tuesday, November 17.** Same night, earlier start:
-sign-in from about 6:30, the house band opens at 7, the floor opens at 7:30,
-and the night wraps up at 9.
-:::
-
 ::: facts
 - **When** — Every Tuesday, 7 pm Central
 - **Where** — Shoreline Brewery, 208 W. Wabash St, Michigan City, IN
