@@ -18,6 +18,9 @@ description: Songs the Shoreline Brewery open jam house band plays and can back 
 - 4 Non Blondes · What's Up?
 - Chris Isaak · Wicked Game
 - Chris Stapleton · Tennessee Whiskey
+- Cream · Sunshine of Your Love
+- Doobie Brothers · Long Train Running
+- Eric Clapton · Layla
 - Fleetwood Mac · Dreams
 - Jimi Hendrix · Hey Joe
 - Jimi Hendrix · Little Wing
@@ -34,6 +37,7 @@ description: Songs the Shoreline Brewery open jam house band plays and can back 
 - Rolling Stones · You Can't Always Get What You Want
 - Steve Miller Band · Fly Like an Eagle
 - Stevie Wonder · Superstition
+- Stevie Wonder · I Wish
 - Talking Heads · Psycho Killer
 - The Clovers · Love Potion #9
 - The Meters · Cissy Strut
