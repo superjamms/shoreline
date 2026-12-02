@@ -53,6 +53,9 @@ put it on the [sign up form](/signup/) ahead of time so the house band can
 prepare.
 :::
 
+Looking for something to play with the house band? See the
+[commonly requested songs](/requested.html) — the ones people ask for most.
+
 === footer
 
 Questions, or want a slot for your band? Reach the jam through the

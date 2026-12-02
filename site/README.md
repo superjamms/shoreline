@@ -11,6 +11,8 @@ content/          the words                 <- edit these
   people.md         -> _site/people.html
   about.md          -> _site/about.html
   songlist.md       -> _site/songlist.html     what the house band can back
+  requested.md      -> _site/requested.html    commonly requested songs (linked
+                                               from songlist, not in the nav)
   events/           one file per night      <- add one a week
     template.md       -> _site/events/template.html   (draft: copy this)
     2026-10-06.md     -> _site/events/2026-10-06.html
