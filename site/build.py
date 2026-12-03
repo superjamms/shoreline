@@ -15,7 +15,8 @@ The same workflow runs every morning for that.
 
 Two kinds of page:
 
-    content/*.md         -> _site/*.html         one nav entry each
+    content/*.md         -> _site/*.html         one nav entry each, unless the
+                                                 page names a `parent:`
     content/events/*.md  -> _site/events/*.html  one night each, kept out of the nav
 
 Anything in static/ (CNAME, the /signup/ redirect) is copied over as-is.
@@ -858,7 +859,8 @@ NAV_LINKS = [
 
 
 def render_nav(pages, current):
-    entries = [p for p in pages if not p["draft"]] + NAV_LINKS
+    # a page with a parent is a sub-page: reached from its parent, not the nav
+    entries = [p for p in pages if not p["draft"] and not p["parent"]] + NAV_LINKS
     entries.sort(key=lambda e: e["order"])  # stable: pages keep their ranking
     items = []
     for page in entries:
