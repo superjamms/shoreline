@@ -11,8 +11,8 @@ content/          the words                 <- edit these
   people.md         -> _site/people.html
   about.md          -> _site/about.html
   songlist.md       -> _site/songlist.html     what the house band can back
-  requested.md      -> _site/requested.html    commonly requested songs (linked
-                                               from songlist, not in the nav)
+  requested.md      -> _site/requested.html    retired: points to the songlist's
+                                               ★ songs; delete after mid-Dec 2026
   events/           one file per night      <- add one a week
     template.md       -> _site/events/template.html   (draft: copy this)
     2026-10-06.md     -> _site/events/2026-10-06.html
@@ -207,7 +207,7 @@ Each block renders a specific layout:
 | `kicker` | a paragraph | the italic closing line |
 | `video` | a list of `- **Caption** — youtube-url`, caption optional | embedded clips, two up, each with a link out to YouTube |
 | `setlist` | `### Act — kind` rows, each followed by `- Song · Artist · Key` items | the night's setlist, grouped by act |
-| `songlist` | a list of `- Artist · Song · Key`, key optional | the house band's songlist, one flat list in the order written |
+| `songlist` | a list of `- Artist · Song · Key`, key optional; start an item with `★` to mark it often requested | the house band's songlist, one flat list in the order written, requested songs starred |
 | `schedule` | `limit:` and `empty:` options | the upcoming nights, soonest first — built from `content/events/` |
 | `recaps` | `limit:` and `empty:` options | the past nights, most recent first — built from `content/events/` |
 

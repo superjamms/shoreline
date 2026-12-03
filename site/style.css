@@ -700,6 +700,14 @@ code {
 
 .songlist .song-by { flex: 0 0 11rem; }
 
+/* ★ after the title: a song people often ask for. */
+.song-star {
+  margin-left: 0.4rem;
+  font-size: 0.85rem;
+  line-height: 1;
+  color: var(--accent);
+}
+
 /* ---------- plain lists ---------- */
 
 section ul:not(.numbers):not(.list):not(.events),

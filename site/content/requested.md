@@ -9,6 +9,11 @@ description: Songs most often requested at the Shoreline Brewery open jam.
 
 === block
 
+::: callout
+This list now lives on [the house band songlist](/songlist.html) — the
+requested songs are the ones marked ★.
+:::
+
 ^ Sorted by artist
 
 ## The list

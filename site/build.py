@@ -485,12 +485,19 @@ def render_setlist(lines, where):
 #
 # Artist first, because that's what the list is sorted by. Same separators as
 # ::: setlist; the key is optional. Rows render in the order they're written.
+# A leading star marks a song people often request; it renders after the title:
+#
+#   - ★ Wilson Pickett · Mustang Sally
 SONGLIST_FIELDS = ("by", "song", "key")
+SONGLIST_STAR = "★"
 
 
 def render_songlist(lines, where):
     rows = []
     for item in list_items(lines):
+        starred = item.startswith(SONGLIST_STAR)
+        if starred:
+            item = item[len(SONGLIST_STAR):].strip()
         fields = SONG_SEP_RE.split(item)
         if len(fields) < 2 or not fields[0].strip() or not fields[1].strip():
             sys.exit(f"{where}: ::: songlist — item needs 'Artist · Title':\n  {item[:70]}")
@@ -499,6 +506,12 @@ def render_songlist(lines, where):
             for name, value in zip(SONGLIST_FIELDS, fields)
             if value.strip()
         ]
+        if starred:
+            cells.insert(
+                2,
+                '<span class="song-star" role="img" aria-label="often requested"'
+                f' title="Often requested">{SONGLIST_STAR}</span>',
+            )
         rows.append("<li>" + "".join(cells) + "</li>")
     if not rows:
         sys.exit(f"{where}: ::: songlist — no songs in the block")
