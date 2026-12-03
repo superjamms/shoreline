@@ -1,7 +1,6 @@
 ---
 slug: requested
 parent: songlist
-draft: true
 title: Commonly requested songs
 eyebrow: What people ask the house band for
 standfirst: The songs jammers and the crowd ask for most often. Some are on the house band's own list, some aren't — but they come up often enough that they're worth knowing if you want to sit in.
