@@ -40,9 +40,11 @@ description: Songs most often requested at the Shoreline Brewery open jam.
 :::
 
 ::: callout
-Want to play one of these? Put it on the [sign up form](/signup/) ahead of
-time with the key you want it in. For the songs the house band plays on its
-own, see [the house band songlist](/songlist.html).
+Want to play something that isn't here or on
+[the house band songlist](/songlist.html)? Put it on the
+[sign up form](/signup/) ahead of time, with the key you want it in, so the
+house band can prepare. Signing up for a song on this list helps too — it lets
+the band know what to expect.
 :::
 
 === footer
