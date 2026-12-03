@@ -2,9 +2,9 @@
 slug: songlist
 order: 3
 nav: Songlist
-title: The house band songlist
-eyebrow: What the house band might play
-standfirst: An unfiltered, uncategorized list of songs the house band might play during the night's first set — and a good place to start if you want them to back you. The starred ones are the songs jammers and the crowd ask for most.
+title: The songlist
+eyebrow: What the house band might play, or can back
+standfirst: An unfiltered, uncategorized list of songs the house band might play during the night's first set, or can back you if you want to play — it is a good place to start if you want them to back you. The starred ones are the songs jammers and the crowd ask for most.
 description: Songs the Shoreline Brewery open jam house band plays and can back you on.
 ---
 
