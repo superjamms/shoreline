@@ -19,12 +19,14 @@ description: Songs the Shoreline Brewery open jam house band plays and can back 
 - ★ Chris Isaak · Wicked Game
 - ★ Chris Stapleton · Tennessee Whiskey
 - ★ Cream · Sunshine of Your Love
+- ★ Darius Rucker · Wagon Wheel
 - Doobie Brothers · Long Train Running
 - Eric Clapton · Layla
 - Fleetwood Mac · Dreams
 - ★ Jimi Hendrix · Hey Joe
 - ★ Jimi Hendrix · Little Wing
 - ★ Led Zeppelin · Rock and Roll
+- ★ Marshall Tucker Band · Can You See?
 - Nirvana · Lithium
 - Nirvana · Something in the way
 - ★ Radiohead · Creep
